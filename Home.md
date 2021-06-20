@@ -4,6 +4,8 @@ Zain Kamal -- z.kamal2021@gmail.com
 
 [My GlowScript Repository](https://www.glowscript.org/#/user/ZainKamal/folder/MyPrograms/)
 
+[Video Lessons](https://sites.google.com/view/space-science-with-spice)
+
 
 Controls:
 * Shift + left click + drag ⟶ Pan
@@ -18,18 +20,18 @@ Controls:
 
 [Link to run](https://www.glowscript.org/#/user/ZainKamal/folder/MyPrograms/program/1.Solar-System(Basic))
 
-## 2. Three Body Problem
-
-[Link to run](https://www.glowscript.org/#/user/ZainKamal/folder/MyPrograms/program/2.Three-Body-Sim)
-
-This is separate from project 3 because I particularly liked these initial conditions.
-
-## 3. Randomized N-Body Simulation
+## 2. Randomized N-Body Simulation
 
 [Link to run](https://www.glowscript.org/#/user/ZainKamal/folder/MyPrograms/program/3.Randomized-n-Body-Sim)
 
 TODO:
-* Account for collisions to prevent "explosion to infinity"
+- [ ] Account for collisions to prevent "explosion to infinity"
+
+### 2.1. Three Body Problem
+
+[Link to run](https://www.glowscript.org/#/user/ZainKamal/folder/MyPrograms/program/2.Three-Body-Sim)
+
+This is just a set of initial conditions I particularly liked. 
 
 ## 4. Rutherford Scattering
 
@@ -46,11 +48,11 @@ A fun little quote from Rutherford himself:
 
 ## Future Project Ideas
 
-* Augment Project 1 with a randomized asteroid belt (1.1)
-* Model spaghettification phenomena with my [gravity function](https://www.glowscript.org/#/user/ZainKamal/folder/Reference/program/GravityFunction/edit) and vpython springs
-* Account for collisions in Project 3
-* 3D game of life inspired by [this video](https://www.youtube.com/watch?v=dQJ5aEsP6Fs)
-* Model a string with vpython springs
+- [ ] Augment Project 1 with a randomized asteroid belt (1.1)
+- [ ] Model spaghettification phenomena with my [gravity function](https://www.glowscript.org/#/user/ZainKamal/folder/Reference/program/GravityFunction/edit) and vpython springs
+- [ ] Account for collisions in Project 3
+- [ ] 3D game of life inspired by [this video](https://www.youtube.com/watch?v=dQJ5aEsP6Fs)
+- [ ] Model a string with vpython springs
 
 
 _[GlowScript Documentation](https://www.glowscript.org/docs/VPythonDocs/index.html)_
